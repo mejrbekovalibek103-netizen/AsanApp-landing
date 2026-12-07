@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AsanApp — Learn English step by step</title>
+  <meta name="description" content="AsanApp is a mobile app for learning English: placement test A0–B2, 20 units for your level, flashcards, grammar and daily progress. Coming soon to Google Play.">
+  <meta name="theme-color" content="#FFF6EE">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AsanApp — Learn English step by step">
+  <meta property="og:description" content="Placement test, 20 units for your level, flashcards, grammar and daily progress. Coming soon to Google Play.">
+  <meta property="og:image" content="assets/icon-512.png">
+
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Unbounded:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="nav" id="nav">
+    <div class="nav__inner">
+      <a href="#top" class="nav__brand">
+        <img src="assets/icon-192.png" alt="" width="34" height="34">
+        <span>AsanApp</span>
+      </a>
+      <nav class="nav__links" aria-label="Main">
+        <a href="#features" data-ru="Возможности">Features</a>
+        <a href="#demo" data-ru="Видео">Demo</a>
+        <a href="#how" data-ru="Как это работает">How it works</a>
+        <a href="#contact" data-ru="Контакты">Contact</a>
+      </nav>
+      <button class="lang" id="langBtn" type="button" aria-label="Switch language">
+        <span data-lang="en">EN</span><span class="lang__sep">/</span><span data-lang="ru">RU</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="container hero__grid">
+        <div class="hero__text">
+          <span class="badge reveal">
+            <span class="badge__dot"></span>
+            <span data-ru="Скоро в Google Play">Coming soon to Google Play</span>
+          </span>
+          <h1 class="hero__title reveal">
+            <span data-ru="Учи английский">Learn English</span><br>
+            <span class="accent" data-ru="шаг за шагом">step by step</span>
+          </h1>
+          <p class="hero__lead reveal" data-ru="AsanApp определяет твой уровень за 15 вопросов и даёт уроки, слова и грамматику именно под него — от A0 до&nbsp;B2.">
+            AsanApp finds your level in 15 questions and gives you lessons, words and grammar made for it — from A0 to&nbsp;B2.
+          </p>
+          <div class="hero__cta reveal">
+            <a href="#demo" class="btn btn--primary">
+              <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M8 5v14l11-7z"/></svg>
+              <span data-ru="Смотреть видео">Watch the demo</span>
+            </a>
+            <!-- When the app is published, replace this element with:
+                 <a href="https://play.google.com/store/apps/details?id=YOUR.PACKAGE" class="gplay" target="_blank" rel="noopener"> ... </a> -->
+            <span class="gplay gplay--soon" aria-label="Google Play — coming soon">
+              <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true">
+                <path fill="#34A853" d="M3.6 2.2 13.4 12l-9.8 9.8c-.4-.2-.6-.6-.6-1.1V3.3c0-.5.2-.9.6-1.1z"/>
+                <path fill="#FBBC04" d="m16.8 15.4-3.4-3.4 3.4-3.4 3.8 2.2c1.1.6 1.1 1.8 0 2.4z"/>
+                <path fill="#4285F4" d="M16.8 15.4 13.4 12l-9.8 9.8c.4.2.9.2 1.4-.1z"/>
+                <path fill="#EA4335" d="M16.8 8.6 5 2.3c-.5-.3-1-.3-1.4-.1L13.4 12z"/>
+              </svg>
+              <span class="gplay__txt">
+                <small data-ru="Скоро в">Coming soon to</small>
+                <b>Google Play</b>
+              </span>
+            </span>
+          </div>
+        </div>
+
+        <div class="hero__phones reveal">
+          <div class="phone phone--back">
+            <img src="assets/screen-card.webp" alt="Flashcards screen" width="600" height="1343">
+          </div>
+          <div class="phone phone--front">
+            <img src="assets/screen-home.webp" alt="AsanApp home screen" width="600" height="1343">
+          </div>
+          <div class="hero__glow" aria-hidden="true"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STATS ============ -->
+    <section class="stats">
+      <div class="container stats__grid">
+        <div class="stat reveal"><b>15</b><span data-ru="вопросов в тесте уровня">placement-test questions</span></div>
+        <div class="stat reveal"><b>20</b><span data-ru="юнитов на каждый уровень">units for every level</span></div>
+        <div class="stat reveal"><b>10</b><span data-ru="заданий в каждом юните">tasks in each unit</span></div>
+        <div class="stat reveal"><b>A0–B2</b><span data-ru="уровни английского">English levels</span></div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES ============ -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-ru="Возможности">Features</span>
+          <h2 data-ru="Всё для ежедневной практики">Everything for daily practice</h2>
+          <p data-ru="Короткие уроки, которые легко встроить в день. Приложение подстраивается под твой уровень.">Short lessons that fit into your day. The app adapts to your level.</p>
+        </div>
+
+        <div class="feature reveal">
+          <div class="feature__media"><div class="phone phone--sm"><img src="assets/screen-quiz2.webp" alt="Placement test question" loading="lazy" width="600" height="1343"></div></div>
+          <div class="feature__text">
+            <span class="feature__num">01</span>
+            <h3 data-ru="Тест на уровень">Placement test</h3>
+            <p data-ru="15 вопросов — от простых к сложным. В конце ты видишь свой уровень от A0 до B2, и приложение собирает программу под него.">15 questions, from easy to hard. At the end you see your level from A0 to B2, and the app builds a programme for it.</p>
+          </div>
+        </div>
+
+        <div class="feature feature--rev reveal">
+          <div class="feature__media"><div class="phone phone--sm"><img src="assets/screen-units.webp" alt="Units list" loading="lazy" width="600" height="1343"></div></div>
+          <div class="feature__text">
+            <span class="feature__num">02</span>
+            <h3 data-ru="20 юнитов под твой уровень">20 units for your level</h3>
+            <p data-ru="Каждый юнит — 10 заданий: слова, грамматика и мини-тест. Следующий юнит открывается после прохождения предыдущего.">Each unit has 10 tasks: words, grammar and a mini-test. The next unit unlocks when you finish the previous one.</p>
+          </div>
+        </div>
+
+        <div class="feature reveal">
+          <div class="feature__media"><div class="phone phone--sm"><img src="assets/screen-card.webp" alt="Flashcard" loading="lazy" width="600" height="1343"></div></div>
+          <div class="feature__text">
+            <span class="feature__num">03</span>
+            <h3 data-ru="Карточки слов">Word flashcards</h3>
+            <p data-ru="Слова по темам: учёба, работа, еда, спорт и другие. Нажми на карточку, чтобы увидеть перевод, и отметь — знаешь или нет.">Words grouped by topic: study, work, food, sport and more. Tap a card to see the translation and mark whether you know it.</p>
+          </div>
+        </div>
+
+        <div class="feature feature--rev reveal">
+          <div class="feature__media"><div class="phone phone--sm"><img src="assets/screen-grammar.webp" alt="Grammar rules" loading="lazy" width="600" height="1343"></div></div>
+          <div class="feature__text">
+            <span class="feature__num">04</span>
+            <h3 data-ru="Грамматика с примерами">Grammar with examples</h3>
+            <p data-ru="Понятные правила с примерами из жизни — только те темы, что нужны на твоём уровне.">Clear rules with real-life examples — only the topics you need at your level.</p>
+          </div>
+        </div>
+
+        <div class="feature reveal">
+          <div class="feature__media"><div class="phone phone--sm"><img src="assets/screen-progress.webp" alt="Progress screen" loading="lazy" width="600" height="1343"></div></div>
+          <div class="feature__text">
+            <span class="feature__num">05</span>
+            <h3 data-ru="Прогресс и серия дней">Progress and daily streak</h3>
+            <p data-ru="Очки опыта, серия дней подряд и количество выученных слов — видно, как растёт твой английский.">XP, a daily streak and the number of words learned — you can see your English grow.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DEMO ============ -->
+    <section class="section section--tint" id="demo">
+      <div class="container demo">
+        <div class="demo__text reveal">
+          <span class="eyebrow" data-ru="Видео">Demo</span>
+          <h2 data-ru="Посмотри приложение за минуту">See the app in one minute</h2>
+          <p data-ru="Короткая видеопрезентация: тест уровня, юниты, карточки, грамматика и прогресс.">A short video tour: placement test, units, flashcards, grammar and progress.</p>
+        </div>
+        <div class="demo__video reveal">
+          <div class="phone phone--video">
+            <video id="demoVideo" controls playsinline preload="none" poster="assets/demo-poster.jpg" width="720" height="1280">
+              <source src="assets/asanapp-demo.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow" data-ru="Как это работает">How it works</span>
+          <h2 data-ru="Три шага до первого урока">Three steps to your first lesson</h2>
+        </div>
+        <ol class="steps">
+          <li class="step reveal">
+            <span class="step__n">1</span>
+            <h3 data-ru="Войди">Sign in</h3>
+            <p data-ru="Через email или аккаунт Google — за пару секунд.">With email or your Google account — in seconds.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n">2</span>
+            <h3 data-ru="Пройди тест">Take the test</h3>
+            <p data-ru="15 вопросов определят твой уровень от A0 до&nbsp;B2.">15 questions find your level from A0 to&nbsp;B2.</p>
+          </li>
+          <li class="step reveal">
+            <span class="step__n">3</span>
+            <h3 data-ru="Учись каждый день">Learn every day</h3>
+            <p data-ru="Проходи юниты, учи слова и следи за прогрессом.">Complete units, learn words and track your progress.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ============ STATUS ============ -->
+    <section class="section section--tint">
+      <div class="container status reveal">
+        <div class="status__icon"><img src="assets/icon-192.png" alt="" width="96" height="96" loading="lazy"></div>
+        <div>
+          <span class="eyebrow" data-ru="Статус проекта">Project status</span>
+          <h2 data-ru="Приложение в разработке">The app is in development</h2>
+          <p data-ru="AsanApp прошёл отбор на Technopark EXPO 2026. Сейчас мы готовим релиз в Google Play — ссылка появится на этой странице.">AsanApp was selected for Technopark EXPO 2026. We are now preparing the Google Play release — the link will appear on this page.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact reveal">
+          <div class="contact__text">
+            <span class="eyebrow" data-ru="Контакты">Contact</span>
+            <h2 data-ru="Есть вопросы или идеи?">Questions or ideas?</h2>
+            <p data-ru="Пишите автору проекта в Telegram.">Message the project author on Telegram.</p>
+            <div class="contact__person">
+              <span class="contact__role" data-ru="Автор и разработчик">Author &amp; developer</span>
+              <b data-ru="Alibek Meirbekov">Alibek Meirbekov</b>
+            </div>
+          </div>
+          <a class="btn btn--tg" href="https://t.me/Alibek_M9" target="_blank" rel="noopener">
+            <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21.9 4.3 18.7 19.4c-.2 1-.9 1.3-1.7.8l-4.8-3.5-2.3 2.2c-.3.3-.5.5-1 .5l.3-4.9 8.9-8c.4-.3-.1-.5-.6-.2L6.5 13.2l-4.7-1.5c-1-.3-1-1 .2-1.5L20.5 3c.9-.3 1.6.2 1.4 1.3z"/></svg>
+            <span>@Alibek_M9</span>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <span class="footer__brand"><img src="assets/icon-192.png" alt="" width="24" height="24" loading="lazy"> AsanApp</span>
+      <span>© <span id="year">2026</span> AsanApp · Technopark EXPO 2026</span>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
